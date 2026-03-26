@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Follow music</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="manifest" href="./manifest.json">
+    <script src="./js/index.js" type="module" defer></script>
+</head>
+<body>
+
+    <div id="app">
+
+      <header>
+            <button> <img src="./assets/search.svg" alt=""></button>
+             <h5>Follow music</h5>
+             <div><img src="./assets/user-round (1).svg" alt=""></div>
+      </header>
+
+      <main>
+          
+         <div class="music-player">
+            <div class="sphere-container">
+                 <div class="sphere-main"></div>
+            
+            </div>
+            <button id="prev-aud"><img src="./assets/step-back.svg" alt=""></button>
+            <button id="play"><img src="./assets/play.svg" alt=""></button>
+            <button id="next-aud"><img src="./assets/skip-forward.svg" alt=""></button>
+         </div>
+
+         <button id="define-music">
+           <img src="./assets/Vector.svg" alt=""> Распознать музыку
+         </button>
+
+
+
+      </main>
+      
+         <div class="tool-bar">
+
+            <div class="tool-bar_info">
+               <img id="current-music-icon" src="./assets/music-icons/interstellar-1.jpg" alt="">
+               <div class="tool-bar-info-subtitle">
+                  <p id="current-music-name">Interstellar</p>
+                  <p id="current-artist-name">Hans Zimmer</p>
+               </div>
+            </div>
+            
+            <div>
+               <p class="audio-timline">00:00</p>
+               <div id="progress">
+                   <div id="progress-bar"></div>
+               </div>
+            </div>
+            
+            <div class="tool-bar-sound">
+               <img src="./assets/volume-2.svg" alt="">
+               <div id="volume-progress">
+                      <div id="volume-progress-bar"></div>
+               </div>
+           
+            </div>
+         </div>
+      <footer></footer>
+      
+    </div>
+    
+
+    
+</body>
+</html>
